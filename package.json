@@ -93,7 +93,7 @@
   "dependencies": {
     "@sparticuz/chromium": "^149.0.0",
     "@vercel/firewall": "^1.2.5",
-    "htmlparser2": "^10.1.0",
+    "htmlparser2": "^12.0.0",
     "playwright": "^1.62.1",
     "sharp": "^0.35.4",
     "tldts": "^7.4.11"
